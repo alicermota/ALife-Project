@@ -1,0 +1,5 @@
+Run build_windows.bat on a Windows computer.
+
+The generated graphical executable will be placed here:
+
+    executables\windows\ALife.exe
