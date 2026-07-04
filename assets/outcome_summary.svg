@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 260" role="img" aria-labelledby="title desc">
+  <title id="title">Simulation outcomes by trial</title>
+  <desc id="desc">Bar chart showing how many seeded simulation trials ended in success, extinction, or the generation limit.</desc>
+  <rect width="720" height="260" fill="#f8fafc"/>
+  <text x="52" y="36" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#0f172a">Run outcomes</text>
+  <text x="52" y="91" font-family="Arial, sans-serif" font-size="14" fill="#0f172a">Success</text><rect x="170" y="72" width="430.0" height="28" rx="4" fill="#16a34a"/><text x="610.0" y="91" font-family="Arial, sans-serif" font-size="14" fill="#0f172a">12</text><text x="52" y="139" font-family="Arial, sans-serif" font-size="14" fill="#0f172a">Extinction</text><rect x="170" y="120" width="0.0" height="28" rx="4" fill="#dc2626"/><text x="180.0" y="139" font-family="Arial, sans-serif" font-size="14" fill="#0f172a">0</text><text x="52" y="187" font-family="Arial, sans-serif" font-size="14" fill="#0f172a">Step Limit</text><rect x="170" y="168" width="0.0" height="28" rx="4" fill="#f59e0b"/><text x="180.0" y="187" font-family="Arial, sans-serif" font-size="14" fill="#0f172a">0</text>
+</svg>

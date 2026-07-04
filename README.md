@@ -45,6 +45,20 @@ The world is round: Zizoids, Wsiloids, and vision wrap across opposite edges.
 Good results are achieved when the population reaches the configured
 `max_zizoids` after at least 50 generations.
 
+# Analysis
+
+The repository includes a reproducible headless analysis script:
+
+```bash
+python analysis.py
+```
+
+It runs multiple seeded simulations and writes survival statistics, aggregate
+fitness curves, and outcome charts to [`docs/analysis.md`](docs/analysis.md).
+The generated CSV files in `analysis/` can be used to inspect final
+population, births, deaths, food eaten, movement rate, and best-ever age for
+each run.
+
 # Build the Windows Executable
 
 PyInstaller must run on Windows to create the required `.exe`. In Command
