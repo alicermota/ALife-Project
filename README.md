@@ -1,20 +1,12 @@
 # ALIFE - Zizoids vs Wsiloids
 
-## Recruiter Summary
-
 University group introductory artificial-life simulation project. It models prey agents evolving in a predator-prey environment using neural-network-style decision weights, a genetic algorithm, simulation parameters, visual feedback, and reproducible run summaries.
 
 ## Technical Summary
 
 The project includes a Pygame simulation, agent state/chromosome matrices, genetic algorithm logic, metrics collection, a headless analysis script, generated CSV summaries, SVG charts, and build notes for desktop executables. It should be read as an early AI/simulation project, not as a production ML system.
 
-## Project Status
-
-Completed university group project.
-
-## Group Project Note
-
-This was a university group project. TODO: add Alice Mota's specific contributions once confirmed from the report, team notes, or submission history.
+## Project Details
 
 Artificial life simulation for the AI course. **Zizoids** (prey) have a brain (neural network) that evolves via a genetic algorithm to search for food and escape **Wsiloids** (predators), which move randomly and never die.
 
